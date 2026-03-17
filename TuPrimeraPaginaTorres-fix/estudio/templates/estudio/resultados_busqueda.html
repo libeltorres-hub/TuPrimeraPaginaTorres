@@ -1,0 +1,23 @@
+{% extends "estudio/padre.html" %}
+
+{% block titulo %}
+Resultados
+{% endblock %}
+
+{% block contenido_que_cambia %}
+
+<h2>Resultados de búsqueda</h2>
+
+<ul>
+
+{% for abogado in abogados %}
+
+<li>
+{{abogado.nombre}} - {{abogado.especialidad}}
+</li>
+
+{% endfor %}
+
+</ul>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "estudio/padre.html" %}
+
+{% block titulo %}
+Buscar Abogado
+{% endblock %}
+
+{% block contenido_que_cambia %}
+
+<h2>Buscar Abogado</h2>
+
+<form action="/resultados/" method="GET">
+
+<input type="text" name="nombre" placeholder="Nombre del abogado">
+
+<button type="submit">Buscar</button>
+
+</form>
+
+{% endblock %}

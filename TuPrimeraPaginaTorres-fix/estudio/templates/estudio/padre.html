@@ -1,0 +1,31 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block titulo %} Estudio Torres {% endblock %}</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0;">
+    <header style="background-color: #2c3e50; color: white; padding: 20px; text-align: center;">
+        <h1>Estudio Jurídico Torres & Asociados</h1>
+        <nav>
+            <a href="/" style="color: white; margin: 10px; text-decoration: none;">Inicio</a>
+            <a href="/abogado-form/" style="color: white; margin: 10px; text-decoration: none;">Nuevo Abogado</a>
+            <a href="/cliente-form/" style="color: white; margin: 10px; text-decoration: none;">Clientes</a>
+            <a href="/juicio-form/" style="color: white; margin: 10px; text-decoration: none;">Juicios</a>
+            <a href="/buscar-abogado/" style="color: white; margin: 10px; text-decoration: none;">Buscar Abogado</a>
+        </nav>
+    </header>
+
+    <main style="padding: 20px;">
+        {% block contenido_que_cambia %}
+        {% endblock %}
+    </main>
+
+    <footer style="text-align: center; margin-top: 50px;">
+        <hr>
+        <p>TP Python - TuPrimeraPaginaTorres - 2026</p>
+    </footer>
+</body>
+</html>

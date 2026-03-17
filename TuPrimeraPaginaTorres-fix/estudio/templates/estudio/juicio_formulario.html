@@ -1,0 +1,21 @@
+{% extends "estudio/padre.html" %}
+
+{% block titulo %}
+Formulario Juicio
+{% endblock %}
+
+{% block contenido_que_cambia %}
+
+<h2>Registrar Juicio</h2>
+
+<form action="" method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Guardar Juicio</button>
+
+</form>
+
+{% endblock %}

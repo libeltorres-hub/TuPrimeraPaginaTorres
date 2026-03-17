@@ -1,0 +1,8 @@
+{% extends "estudio/padre.html" %}
+{% block contenido_que_cambia %}
+    <h2>Registrar Nuevo Abogado</h2>
+    <form action="" method="POST"> {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Guardar Abogado</button>
+    </form>
+{% endblock %}
